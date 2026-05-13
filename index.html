@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Dulce Copla — pastelería artesanal. Tartas, postres y dulces hechos con dedicación.">
+  <title>Dulce Copla | Pastelería artesanal</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header" id="inicio">
+    <nav class="navbar" aria-label="Principal">
+      <a class="logo" href="#inicio">Dulce Copla</a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="Abrir menú">
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+      </button>
+      <ul class="nav-menu" id="nav-menu">
+        <li><a href="#inicio">Inicio</a></li>
+        <li><a href="#productos">Productos</a></li>
+        <li><a href="#nosotros">Nosotros</a></li>
+        <li><a href="#opiniones">Opiniones</a></li>
+        <li><a href="#galeria">Galería</a></li>
+        <li><a class="nav-cta" href="#contacto">Pedidos</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-bg" aria-hidden="true"></div>
+      <div class="hero-inner">
+        <p class="hero-eyebrow">Pastelería artesanal</p>
+        <h1 class="hero-title">Dulce Copla</h1>
+        <p class="hero-lead">Cada creación es una copla de sabor: ingredientes nobles, manos expertas y el tiempo justo para que el dulce sea inolvidable.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#productos">Ver destacados</a>
+          <a class="btn btn-ghost" href="#contacto">Consultar pedido</a>
+        </div>
+      </div>
+      <div class="hero-scroll" aria-hidden="true">
+        <span>Descubrir</span>
+        <span class="hero-scroll-line"></span>
+      </div>
+    </section>
+
+    <section class="section section-products" id="productos">
+      <div class="container">
+        <header class="section-head">
+          <span class="section-label">Selección</span>
+          <h2 class="section-title">Productos destacados</h2>
+          <p class="section-desc">Lo más pedido en nuestra cocina: equilibrio entre tradición y un toque contemporáneo.</p>
+        </header>
+        <div class="product-grid">
+          <article class="product-card">
+            <div class="product-media">
+              <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=600&q=80" alt="Tarta de chocolate artesanal" width="600" height="480" loading="lazy">
+            </div>
+            <div class="product-body">
+              <h3>Tarta Selene</h3>
+              <p>Chocolate belga, crema ligera y base crujiente. Ideal para compartir.</p>
+              <span class="product-price">desde $12.500</span>
+            </div>
+          </article>
+          <article class="product-card">
+            <div class="product-media">
+              <img src="https://images.unsplash.com/photo-1563729784474-d77dbb933a9e?w=600&q=80" alt="Cupcakes decorados" width="600" height="480" loading="lazy">
+            </div>
+            <div class="product-body">
+              <h3>Caja Copla</h3>
+              <p>Seis cupcakes con buttercream suave y detalles dorados a mano.</p>
+              <span class="product-price">$8.900</span>
+            </div>
+          </article>
+          <article class="product-card">
+            <div class="product-media">
+              <img src="https://images.unsplash.com/photo-1621303837174-89787a7d4729?w=600&q=80" alt="Macarons en tonos pastel" width="600" height="480" loading="lazy">
+            </div>
+            <div class="product-body">
+              <h3>Macarons surtidos</h3>
+              <p>Almendra fina y rellenos de temporada. Presentación en caja regalo.</p>
+              <span class="product-price">$11.200</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-about" id="nosotros">
+      <div class="container about-grid">
+        <div class="about-media reveal">
+          <img src="https://images.unsplash.com/photo-1464349095431-e9a21285b5f3?w=800&q=80" alt="Manos amasando masa en cocina" width="800" height="1000" loading="lazy">
+          <div class="about-badge">
+            <span class="about-badge-num">12+</span>
+            <span class="about-badge-text">años de oficio</span>
+          </div>
+        </div>
+        <div class="about-copy reveal">
+          <span class="section-label">Sobre nosotros</span>
+          <h2 class="section-title">Hecho a mano, con calma</h2>
+          <p class="about-text">Dulce Copla nació del deseo de recuperar el ritmo lento de la pastelería de barrio, con estándares de alta cocina. Trabajamos con harinas seleccionadas, frutas de productores locales y chocolate de origen cuando el postre lo pide.</p>
+          <p class="about-text">No fabricamos en serie: cada pedido recibe atención personal. Si tenés una celebración, un brunch o un regalo, te ayudamos a elegir texturas y sabores que armonicen.</p>
+          <ul class="about-list">
+            <li>Ingredientes de primera</li>
+            <li>Pedidos con anticipación</li>
+            <li>Opciones sin gluten bajo consulta</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-testimonials" id="opiniones">
+      <div class="container">
+        <header class="section-head section-head--center">
+          <span class="section-label">Testimonios</span>
+          <h2 class="section-title">Lo que dicen nuestros clientes</h2>
+        </header>
+        <div class="testimonial-grid">
+          <blockquote class="testimonial-card reveal">
+            <p class="testimonial-quote">“La tarta para el cumple de mi madre fue un espectáculo: elegante, no empalagosa y con un acabado impecable.”</p>
+            <footer>
+              <cite>Valentina M.</cite>
+              <span class="testimonial-stars" aria-label="5 de 5 estrellas">★★★★★</span>
+            </footer>
+          </blockquote>
+          <blockquote class="testimonial-card reveal">
+            <p class="testimonial-quote">“Pedimos la caja de macarons para un evento corporativo. Presentación premium y sabores delicados.”</p>
+            <footer>
+              <cite>Lucas R.</cite>
+              <span class="testimonial-stars" aria-label="5 de 5 estrellas">★★★★★</span>
+            </footer>
+          </blockquote>
+          <blockquote class="testimonial-card reveal">
+            <p class="testimonial-quote">“Se nota el cuidado en cada detalle. Dulce Copla es ya nuestra pastelería de confianza.”</p>
+            <footer>
+              <cite>Marina &amp; Tomás</cite>
+              <span class="testimonial-stars" aria-label="5 de 5 estrellas">★★★★★</span>
+            </footer>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-gallery" id="galeria">
+      <div class="container">
+        <header class="section-head section-head--center">
+          <span class="section-label">Galería</span>
+          <h2 class="section-title">Un vistazo a nuestra mesa</h2>
+        </header>
+        <div class="gallery-grid">
+          <figure class="gallery-item gallery-item--tall reveal">
+            <img src="https://images.unsplash.com/photo-1558636508-e0db381654bd?w=600&q=80" alt="Detalle de pastelería" width="600" height="800" loading="lazy">
+          </figure>
+          <figure class="gallery-item reveal">
+            <img src="https://images.unsplash.com/photo-1486427944299-d1954d23e82d?w=600&q=80" alt="Brownies y repostería" width="600" height="450" loading="lazy">
+          </figure>
+          <figure class="gallery-item reveal">
+            <img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?w=600&q=80" alt="Pan artesanal y dulces" width="600" height="450" loading="lazy">
+          </figure>
+          <figure class="gallery-item gallery-item--wide reveal">
+            <img src="https://images.unsplash.com/photo-1533134242443-d4fd21530572?w=900&q=80" alt="Mesa de postres" width="900" height="500" loading="lazy">
+          </figure>
+          <figure class="gallery-item reveal">
+            <img src="https://images.unsplash.com/photo-1586985289688-ca3cf47d3d5e?w=600&q=80" alt="Galletas decoradas" width="600" height="450" loading="lazy">
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-cta" id="contacto">
+      <div class="container cta-box reveal">
+        <h2 class="cta-title">¿Tenés una fecha especial?</h2>
+        <p class="cta-text">Escribinos por WhatsApp con fecha, cantidad de comensales y cualquier idea de sabor. Respondemos con propuestas y presupuesto.</p>
+        <a class="btn btn-primary btn-large" href="https://wa.me/5491112345678?text=Hola%20Dulce%20Copla%2C%20quiero%20consultar%20un%20pedido." target="_blank" rel="noopener noreferrer">Escribir por WhatsApp</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a class="logo logo--footer" href="#inicio">Dulce Copla</a>
+        <p class="footer-tagline">Pastelería artesanal · Buenos Aires</p>
+      </div>
+      <div class="footer-col">
+        <h3 class="footer-heading">Navegación</h3>
+        <ul class="footer-links">
+          <li><a href="#productos">Productos</a></li>
+          <li><a href="#nosotros">Nosotros</a></li>
+          <li><a href="#galeria">Galería</a></li>
+          <li><a href="#contacto">Contacto</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h3 class="footer-heading">Horario</h3>
+        <p class="footer-text">Lun — Vie · 9 a 19 h<br>Sábados · 10 a 14 h</p>
+      </div>
+      <div class="footer-col">
+        <h3 class="footer-heading">Seguinos</h3>
+        <ul class="footer-social">
+          <li><a href="#" aria-label="Instagram">Instagram</a></li>
+          <li><a href="#" aria-label="Facebook">Facebook</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container footer-bottom-inner">
+        <p>© <span id="year"></span> Dulce Copla. Todos los derechos reservados.</p>
+        <p class="footer-credit">Hecho con mimo</p>
+      </div>
+    </div>
+  </footer>
+
+  <a class="whatsapp-fab" href="https://wa.me/5491112345678?text=Hola%20Dulce%20Copla%2C%20quiero%20hacer%20un%20pedido." target="_blank" rel="noopener noreferrer" aria-label="Contactar por WhatsApp">
+    <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+      <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.435 9.884-9.881 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+    </svg>
+  </a>
+
+  <script src="script.js"></script>
+</body>
+</html>
